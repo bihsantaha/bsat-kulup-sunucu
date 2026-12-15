@@ -1,0 +1,4 @@
+11 Aralık: Linux temel komutlar atölyesi, M5 204
+15 Aralık: Git ve GitHub kullanım semineri
+19 Aralık: Dönem sonu kulüp toplantısı
+22 Aralık: Final haftası çalışma grubu
