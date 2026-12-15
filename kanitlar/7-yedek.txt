@@ -1,0 +1,4 @@
+total 4.0K
+-rw-rw-r-- 1 ubuntu ubuntu 461 Dec 15 14:02 kulup-2026-12-15.tar.gz
+srv/kulup/
+srv/kulup/index.html
