@@ -1,0 +1,12 @@
+LISTEN 0      511          0.0.0.0:8041      0.0.0.0:*   
+LISTEN 0      511             [::]:8041         [::]:*   
+HTTP/1.1 200 OK
+Server: nginx/1.28.3 (Ubuntu)
+Date: Tue, 15 Dec 2026 10:58:29 GMT
+Content-Type: text/html
+Content-Length: 363
+Last-Modified: Tue, 15 Dec 2026 10:57:15 GMT
+Connection: keep-alive
+ETag: "6b211d0b-16b"
+Accept-Ranges: bytes
+
